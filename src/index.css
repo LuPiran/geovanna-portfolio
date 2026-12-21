@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f6f0e6;
+  --color-cream-dark: #efe6d6;
+  --color-ink: #122033;
+  --color-teal: #0b2545;
+  --color-teal-deep: #07182c;
+  --color-teal-soft: #1b3f6e;
+  --color-peach: #f0a07a;
+  --color-peach-deep: #e08962;
+  --color-gold: #e8b84a;
+  --color-gold-soft: #f3d48a;
+  --color-muted: #5c6b7a;
+  --font-display: "Fraunces", serif;
+  --font-sans: "Outfit", sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: #0b2545;
+  color: #f6f0e6;
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.reveal,
+.reveal-left,
+.reveal-right,
+.reveal-scale,
+.stagger-card,
+.skill-chip {
+  opacity: 0;
+}
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  height: 3px;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: linear-gradient(90deg, #e8b84a, #f0a07a, #0b2545);
+}
+
+.float-soft {
+  animation: float-soft 4.6s ease-in-out infinite;
+}
+
+.float-soft-delayed {
+  animation: float-soft 5.4s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+
+.pulse-soft {
+  animation: pulse-soft 3.8s ease-in-out infinite;
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  background: var(--color-teal);
+  border-block: 1px solid rgba(246, 240, 230, 0.08);
+  padding-block: 0.95rem;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  padding-right: 2.25rem;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--color-cream);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.marquee-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--color-gold);
+  box-shadow: 0 0 0 4px rgba(232, 184, 74, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
