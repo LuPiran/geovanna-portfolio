@@ -34,7 +34,7 @@ export default function Contact() {
                 <span className="block font-script text-5xl text-peach">human and kind</span>
               </h2>
               <p className="mt-5 max-w-md text-sm leading-7 text-cream/75">
-                If you would like to talk about caregiving support, family care, or palliative companionship, send a message and Geovanna will follow up.
+                If you would like to talk about caregiving support, dementia care, family care, or palliative companionship, send a message and Geovanna will follow up.
               </p>
               <div className="mt-8 space-y-2 text-sm text-cream/80">
                 <p>{profile.fullName}</p>

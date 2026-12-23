@@ -22,7 +22,7 @@ export default function Credentials() {
                   key={item.id}
                   type="button"
                   onClick={() => setActive(item.id)}
-                  className={`rounded-full px-4 py-2 text-sm transition ${
+                  className={`rounded-full px-3 py-2 text-xs transition sm:px-4 sm:text-sm ${
                     active === item.id ? 'bg-peach text-teal-deep' : 'border border-cream/20 text-cream hover:bg-white/10'
                   }`}
                 >

@@ -21,7 +21,7 @@ export default function About() {
           <div className="stagger-group mt-8 grid gap-4 sm:grid-cols-2">
             <div className="stagger-card rounded-[1.4rem] bg-white p-5 shadow-sm">
               <p className="text-xs tracking-[0.16em] text-peach-deep uppercase">Focus</p>
-              <p className="mt-2 font-display text-2xl text-teal">Older adults & family care</p>
+              <p className="mt-2 font-display text-2xl text-teal">Older adults, dementia & family care</p>
             </div>
             <div className="stagger-card rounded-[1.4rem] bg-white p-5 shadow-sm">
               <p className="text-xs tracking-[0.16em] text-peach-deep uppercase">Approach</p>
@@ -29,7 +29,7 @@ export default function About() {
             </div>
           </div>
           <p className="mt-6 text-sm leading-6 text-muted">
-            These credentials recognize caregiver education and training. They support informed, compassionate care and are not a professional license.
+            These credentials recognize caregiver, palliative, and dementia education. They support informed, compassionate care and are not a professional license. The Conestoga certificates are for personal learning and do not qualify the recipient to train others.
           </p>
         </div>
       </div>

@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react'
-import { leapTopics, skillGroups } from '../data/content'
+import { learningTopics, skillGroups } from '../data/content'
 
 function MarqueeGroup({ hidden = false }) {
   return (
     <div className="marquee-group" aria-hidden={hidden}>
-      {leapTopics.map((topic) => (
+      {learningTopics.map((topic) => (
         <span key={topic} className="marquee-item">
           <span className="marquee-dot" aria-hidden="true" />
           {topic}
@@ -45,7 +45,7 @@ function Marquee() {
   }, [])
 
   return (
-      <div className="marquee reveal mt-10" aria-label="LEAP Carers topics">
+      <div className="marquee reveal mt-10" aria-label="Caregiving, palliative, and dementia learning topics">
       <div className="marquee-track" ref={trackRef}>
         <MarqueeGroup />
         <MarqueeGroup hidden />
@@ -60,10 +60,10 @@ export default function Skills() {
     <section id="skills" className="overflow-hidden pb-16 md:pb-24">
       <div className="section-shell">
         <div className="reveal max-w-2xl">
-          <p className="font-script text-3xl text-peach-deep">From both certificates</p>
+          <p className="font-script text-3xl text-peach-deep">From all four certificates</p>
           <h2 className="mt-1 font-display text-4xl text-teal md:text-5xl">Skills & Competencies</h2>
           <p className="mt-4 text-base leading-7 text-muted">
-            These are the knowledge areas and practical competencies listed on Geovanna&apos;s Caregiving Essentials microcredential and LEAP Carers training.
+            These are the knowledge areas and practical competencies from Geovanna&apos;s Caregiving Essentials, LEAP Carers, CRADLE+, and Care Partners Education training.
           </p>
         </div>
 

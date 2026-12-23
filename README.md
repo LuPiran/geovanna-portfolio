@@ -17,6 +17,8 @@ O texto do site foi baseado nos certificados:
 
 - Caregiving Essentials (McMaster / D2L Open Courses)
 - LEAP Carers (Pallium Canada)
+- CRADLE+ (Canadian Institute for Seniors Care, Conestoga College)
+- Care Partners Education (Centre for Health Care Research and Innovation, Conestoga College)
 
 ## Contato
 

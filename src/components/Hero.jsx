@@ -55,7 +55,7 @@ export default function Hero() {
               <div>
                 <p className="text-[10px] font-semibold tracking-[0.16em] text-teal uppercase">Trained</p>
                 <p className="font-display text-lg leading-none text-teal">Carer</p>
-                <p className="mt-1 text-[10px] text-muted">Caregiving + LEAP</p>
+                <p className="mt-1 text-[10px] text-muted">Care + Dementia</p>
               </div>
             </div>
           </div>

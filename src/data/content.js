@@ -4,9 +4,9 @@ export const profile = {
   fullName: 'Geovanna Do Nascimento Rodrigues',
   role: 'Trained Carer & Care Companion',
   intro:
-    'I support older adults and people living with serious illness with compassionate, practical, and dignity-centered care.',
+    'I support older adults, people living with dementia, and people with serious illness through compassionate, practical, and dignity-centered care.',
   about:
-    'I am Geovanna Do Nascimento Rodrigues, a trained carer focused on helping families navigate everyday caregiving and palliative support. My learning covers the caregiver role, healthy aging, home safety, medication support, system navigation, and compassionate care for people with serious illness.',
+    'I am Geovanna Do Nascimento Rodrigues, a trained carer focused on helping families navigate everyday caregiving, dementia support, and palliative care. My learning covers the caregiver role, healthy aging, home safety, medication support, system navigation, person-centred dementia care, care-partner wellbeing, and compassionate support for people with serious illness.',
   quote:
     'Care is a mix of skill, patience, and presence. The goal is to help each person feel safe, respected, and supported.',
 }
@@ -18,9 +18,9 @@ export const contact = {
 }
 
 export const stats = [
-  { value: 2, suffix: '', label: 'Certificates earned' },
-  { value: 7, suffix: '', label: 'Learning modules' },
-  { value: 20, suffix: '+', label: 'Hours of study' },
+  { value: 4, suffix: '', label: 'Certificates earned' },
+  { value: 20, suffix: '', label: 'Learning modules' },
+  { value: 28, suffix: '+', label: 'Hours of study' },
 ]
 
 export const credentials = [
@@ -57,7 +57,7 @@ export const credentials = [
     type: 'Certificate of completion',
     date: 'Palliative care training',
     summary:
-      'Learning Essential Approaches to Palliative Care (LEAP) Carers — training for non-professionals on how to support the care needs of someone receiving palliative care.',
+      'Learning Essential Approaches to Palliative Care (LEAP) Carers — training for non-professionals on how to support the care needs of someone receiving palliative care. Completed 3 self-learning modules.',
     outcomes: [
       'Understand the basics of caring for someone with a serious illness.',
       'Advocate for and coordinate care using a palliative care approach.',
@@ -76,6 +76,56 @@ export const credentials = [
       'Self-care',
     ],
   },
+  {
+    id: 'cradle-plus',
+    title: 'CRADLE+',
+    issuer: 'Canadian Institute for Seniors Care · Conestoga College',
+    type: 'Recognition of learning',
+    date: 'December 21, 2026',
+    summary:
+      'Canadian Remote Access for Dementia Learning Experiences + (CRADLE+). A self-directed dementia care course of about 5 hours, built around stories of people living with dementia and the people who support them. Funded by the Government of Canada’s Future Skills Centre.',
+    outcomes: [
+      'Learn from the stories of people living with dementia and what is important to them.',
+      'Explore person-centred, evidence-informed approaches to dementia care.',
+      'Apply those approaches to real-life care scenarios.',
+      'Respond to everyday challenges such as refusal to eat, wandering and distress, and refusal of care.',
+      'Recognize care-provider burnout and the importance of sustainable support.',
+    ],
+    skills: [
+      'Person-centred dementia care',
+      'Evidence-informed approaches',
+      'Real-life care scenarios',
+      'Refusal of care',
+      'Wandering & distress',
+      'Meaningful activities',
+      'Care-provider burnout',
+      'Dignity in dementia care',
+    ],
+  },
+  {
+    id: 'care-partners-education',
+    title: 'Care Partners Education',
+    issuer: 'Centre for Health Care Research and Innovation · Conestoga College',
+    type: 'Recognition of learning',
+    date: 'December 21, 2026',
+    summary:
+      'Completed the 3 Care Partners Education Modules, about 3 hours of self-paced dementia education for family and friend care partners. Developed with care-partner input and funded by the Public Health Agency of Canada.',
+    outcomes: [
+      'Build a practical introduction to dementia for care partners.',
+      'Support personal wellbeing while caring for someone living with dementia.',
+      'Explore dementia care and support options.',
+      'Use learning shaped by the lived experience of family and friend care partners.',
+      'Return to the modules as questions and care needs change over time.',
+    ],
+    skills: [
+      'Introduction to dementia',
+      'Care-partner self-care',
+      'Dementia support options',
+      'Family & friend caregiving',
+      'Lived-experience learning',
+      'Practical dementia education',
+    ],
+  },
 ]
 
 export const services = [
@@ -90,9 +140,19 @@ export const services = [
     icon: 'heart',
   },
   {
+    title: 'Dementia Care Support',
+    text: 'Person-centred support for people living with dementia, including comfort, dignity, and calm responses to everyday care challenges.',
+    icon: 'hands',
+  },
+  {
+    title: 'Care Partner Guidance',
+    text: 'Help for families and friends supporting someone with dementia, including self-care and exploring care and support options.',
+    icon: 'chat',
+  },
+  {
     title: 'Palliative Care Support',
     text: 'Compassionate support for people with serious illness, including personal care, dignity, and end-of-life comfort.',
-    icon: 'hands',
+    icon: 'heart',
   },
   {
     title: 'Advocacy & Family Guidance',
@@ -142,9 +202,30 @@ export const skillGroups = [
       'Caregiver Action Plan',
     ],
   },
+  {
+    title: 'Dementia care',
+    items: [
+      'Person-centred approaches',
+      'Evidence-informed dementia care',
+      'Refusal to eat or receive care',
+      'Wandering and distress',
+      'Disinterest in activities',
+      'Care-provider burnout',
+    ],
+  },
+  {
+    title: 'Care partner education',
+    items: [
+      'Introduction to dementia',
+      'Supporting yourself as a care partner',
+      'Exploring care and support options',
+      'Family and friend caregiving',
+      'Learning from lived experience',
+    ],
+  },
 ]
 
-export const leapTopics = [
+export const learningTopics = [
   'The role of carers',
   'The palliative care approach',
   'Dignity and personal care',
@@ -155,4 +236,14 @@ export const leapTopics = [
   'Preparing for end-of-life',
   'Grief and bereavement',
   'Advocacy and self-care',
+  'Person-centred dementia care',
+  'Stories of people living with dementia',
+  'Refusal to eat',
+  'Wandering and distress',
+  'Disinterest in activities',
+  'Refusal of care visits',
+  'Care-provider burnout',
+  'Introduction to dementia',
+  'Care-partner self-care',
+  'Dementia care and support options',
 ]
